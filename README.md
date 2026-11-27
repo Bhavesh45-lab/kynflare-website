@@ -30,6 +30,7 @@ GitHub-Live-Website/
 ├── terms.html              Terms of Use
 ├── 404.html                "Page not found" page
 ├── robots.txt              Tells search engines they may index the site
+├── sitemap.xml             List of pages for Google
 ├── .gitignore              Files Git should ignore
 ├── README.md               This guide
 ├── css/
@@ -115,5 +116,5 @@ Any static host works. Two simple options:
 - [ ] Forms (registration, warranty, service, contact, newsletter) open the visitor's email app with the details filled in, so they work without a server. Later you can connect a form service (for example Formspree or Netlify Forms) to receive them directly.
 - [ ] Have the Privacy Policy and Terms of Use reviewed by a lawyer before launch.
 - [ ] Add social media links to the footer once the accounts exist.
-- [ ] After the domain works, change `og:image` in `index.html` to the full address, and add a `Sitemap:` line to `robots.txt` if you create a sitemap.
+- [x] Domain connected: www.kynflare.com (share image, canonical address and sitemap.xml set).
 - [ ] The hero, product and exploded-view images were AI-upscaled from mockups. Swap in original high-resolution renders, keeping the same file names, when you have them.
